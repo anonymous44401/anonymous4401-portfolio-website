@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://kit.fontawesome.com/cedb998acc.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="css/style.css" />
+
+    <title>anonymous4401 Portfolio</title>
+  </head>
+  <body>
+    <header id="home">
+      <nav>
+        <h1 class="logo">anonymous4401</h1>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+    <section id="about" class="section container">
+      <br />
+      <br />
+      <br />
+      <br />
+
+      <img
+        src="https://avatars.githubusercontent.com/u/162567077?v=4"
+        alt="Photo of anonymous4401"
+        class="dev-photo"
+      />
+      <h2 class="section-header"><strong>About Me</strong></h2>
+      <p>
+        Hi there! My name's
+        <span class="developer-name">Cameron/anonymous4401</span> and I'm a
+        trainee full-stack developer. I'm currently working as a part-time
+        Delivery Manager at Next PLC, managing a team of 10 staff members.
+      </p>
+      <p>I'm passionate about railways across the UK and Europe</p>
+      <p>
+        I spend a lot of my spare time working on my Realtime Trains API Wrapper
+        project, realtime-trains-py.
+      </p>
+      <p>
+        I primarily work in <strong>Python</strong> as I've been working with
+        Python for a number of years, but I'm working on expanding my knowledge
+        with more programming languages. I'm currently learning
+        <strong>C#</strong>, <strong>PHP</strong>, and <strong>Java</strong> as
+        part of my full stack developer course, and I've previously done some
+        projects in <strong>Go</strong> too. I'm also learning
+        <strong>Rust</strong> in my own time.
+      </p>
+      <p>
+        I've been working with HTML, CSS and JavaScript since I was 12, so I'm
+        familiar with all three. My most recent large project working with these
+        was OneTrack (see below). Throughout the COVID-19 lockdowns, I worked on
+        a variety of projects to test my skills.
+      </p>
+      <p>
+        I often work on small side projects to test and solidify my skills. For
+        example, I recently created a cupboard and fridge inventory management
+        system in Python using a Raspberry Pi and Siri shortcuts, which I hope
+        to convert to a Rust project once I have the right skills.
+      </p>
+    </section>
+    <section id="skills" class="section container">
+      <h2 class="section-header"><strong>Skills</strong></h2>
+      <i class="fa-brands fa-python"></i>
+      <i class="fa-brands fa-html5"></i>
+      <i class="fa-brands fa-square-js"></i>
+      <i class="fa-brands fa-css"></i>
+      <i class="fa-brands fa-bootstrap"></i>
+      <i class="fa-brands fa-git-alt"></i>
+      <i class="fa-brands fa-github"></i>
+    </section>
+    <br />
+    <section id="learning" class="section container">
+      <h2 class="section-header"><strong>I'm Currently Learning</strong></h2>
+      <i class="fa-brands fa-rust"></i>
+      <i class="fa-brands fa-java"></i>
+      <i class="fa-brands fa-php"></i>
+    </section>
+    <div id="projects"></div>
+    <br />
+
+    <section class="section container">
+      <h2 class="section-header"><strong>Projects</strong></h2>
+      <div class="row">
+        <div class="col-lg-6 col-sm-12">
+          <div class="card">
+            <h3 class="card-title">realtime-trains-py</h3>
+            <p>
+              realtime-trains-py is an open-source Python API wrapper designed
+              to allow users to access data directly from the Realtime Trains
+              API, in a simple and user-friendly way.
+            </p>
+            <p>
+              The package includes three different complexity modes that allow
+              you to customise how you want to see the data provided by the API.
+            </p>
+            <p>
+              realtime-trains-py was originally built as part of my A-Level
+              Computer Science Non-Exam Assessment in 2024/2025. It was designed
+              to handle the backend API requests to the Realtime Trains API.
+            </p>
+            <button class="btn btn-primary">
+              <a
+                href="https://github.com/anonymous44401/realtime-trains-py"
+                target="_blank"
+              >
+                Check it out on GitHub
+              </a>
+            </button>
+          </div>
+        </div>
+        <div class="col-lg-6 col-sm-12">
+          <div class="card">
+            <h3 class="card-title">OneTrack</h3>
+            <p>
+              OneTrack is a Train Times website built as part of my A-Level
+              Computer Science Non-Exam Assessment (NEA) for the 2025 exam
+              season.
+            </p>
+            <p>
+              OneTrack allows users to find live train times for at least 90% of
+              National Rail stations across Great Britain using the Realtime
+              Trains API (Application Programming Interface), from Realtime
+              Trains.
+            </p>
+            <p>
+              Users can save their favourite stations for quick access and share
+              their journey. User accounts can be created on the website. These
+              can easily be signed in and out of. If the user wishes, they can
+              also permanently delete their account.
+            </p>
+            <p>
+              OneTrack uses realtime-trains-py to handle a large portion of the
+              backend data processing.
+            </p>
+            <button class="btn btn-secondary">
+              <a
+                href="https://github.com/anonymous44401/OneTrack"
+                target="_blank"
+              >
+                Check it out on GitHub
+              </a>
+            </button>
+          </div>
+        </div>
+        <div class="row">
+          <!-- <div class="col-lg-6 col-sm-12">
+          <div class="card">
+            <h3 class="card-title">realtime-trains-rs</h3>
+            <p>
+              realtime-trains-rs is an open-source Rust API wrapper designed
+              to allow users to access data directly from the Realtime Trains
+              API, in a simple and user-friendly way.
+            </p>
+            <p>
+              The package includes three different complexity modes that allow
+              you to customise how you want to see the data provided by the API.
+            </p>
+            <p>
+              realtime-trains-py was originally built as part of my A-Level
+              Computer Science Non-Exam Assessment in 2024/2025. It was designed
+              to handle the backend API requests to the Realtime Trains API.
+            </p>
+            <button class="btn btn-primary">
+              <a
+                href="https://github.com/anonymous44401/realtime-trains-py"
+                target="_blank"
+              >
+                Check it out on GitHub
+              </a>
+            </button>
+          </div> -->
+        </div>
+      </div>
+    </section>
+    <section id="contact" class="section container">
+      <br />
+      <br />
+      <br />
+      <br />
+      <h2 class="section-header"><strong>Contact</strong></h2>
+      <button class="btn btn-primary">
+        <a href="mailto:anonymous4401.ad@gmail.com" target="_blank"
+          ><i class="fa-solid fa-envelope"></i
+        ></a>
+      </button>
+      <button class="btn btn-primary">
+        <a href="https://github.com/anonymous44401" target="_blank"
+          ><i class="fa-brands fa-github"></i
+        ></a>
+      </button>
+      <button class="btn btn-primary">
+        <a href="https://discord.gg/invite/Kv2FAn7SVf" target="_blank">
+          <i class="fa-brands fa-discord"></i>
+        </a>
+      </button>
+      <button class="btn btn-primary">
+        <a href="#" target="_blank">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+      </button>
+    </section>
+    <footer class="container">
+      <p>&copy; anonymous4401 2026</p>
+      <button class="btn btn-secondary"><a href="#">Back to Top</a></button>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <br />
+  </body>
+</html>

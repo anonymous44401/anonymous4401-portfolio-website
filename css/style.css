@@ -1,0 +1,144 @@
+:root {
+  --primary: #9966cc;
+  --secondary: #4c8cc0;
+}
+
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: rgb(241, 237, 237);
+}
+
+header {
+  z-index: 1;
+  background-color: var(--secondary);
+  width: 100%;
+  height: 5rem;
+  position: fixed;
+  overflow-x: scroll;
+}
+
+header .logo {
+  float: right;
+  font-size: 3rem;
+  color: white;
+  text-align: right;
+  padding-top: 0.5rem;
+  padding-right: 1em;
+}
+
+header ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  padding-top: 1.5rem;
+}
+
+header ul li {
+  float: left;
+  padding-right: 2rem;
+  font-size: 1.25em;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+  transition: ease-in-out 200ms;
+}
+
+header ul li a:hover {
+  text-decoration: none;
+  opacity: 60%;
+}
+
+.section-header {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.developer-name {
+  color: var(--primary);
+  font-weight: bold;
+}
+
+.dev-photo {
+  height: 150px;
+  border-radius: 50%;
+  float: left;
+  margin: 25px;
+}
+
+#learning .fa-brands,
+#skills .fa-brands,
+#learning .fa-solid,
+#skills .fa-solid {
+  font-size: 40px;
+  padding: 10px;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  border: none;
+  transition: ease-in-out 200ms;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary);
+  opacity: 80%;
+}
+
+.btn-secondary {
+  background-color: var(--secondary);
+  border: none;
+  transition: ease-in-out 200ms;
+}
+
+.btn-secondary:hover {
+  background-color: var(--secondary);
+  opacity: 80%;
+}
+
+.card {
+  transition: ease-out 200ms;
+  padding: 1em;
+  margin-right: 1em;
+  margin-top: 1em;
+  width: auto;
+}
+
+.card:hover {
+  scale: 1.01;
+}
+
+.card-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+#contact .btn {
+  border-radius: 35%;
+  width: 70px;
+  height: 70px;
+  background-color: var(--secondary);
+  margin: 10px;
+}
+
+#contact .btn:hover {
+  border-radius: 45%;
+}
+
+#contact .fa-brands,
+#contact .fa-solid {
+  font-size: 30px;
+  margin: 5px;
+}
+
+@media screen and (max-width: 750px) {
+  header .logo {
+    display: none;
+  }
+}
