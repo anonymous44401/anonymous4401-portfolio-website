@@ -75,6 +75,12 @@ a {
   padding: 10px;
 }
 
+.brands-image {
+  height: 40px;
+  margin-top: -1rem;
+  width: auto;
+}
+
 .btn-primary {
   background-color: var(--primary);
   border: none;
