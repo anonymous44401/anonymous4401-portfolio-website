@@ -51,11 +51,6 @@ a {
   transition: ease-in-out 200ms;
 }
 
-header ul li a:hover {
-  text-decoration: none;
-  opacity: 60%;
-}
-
 .section-header {
   font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
 }
@@ -86,20 +81,18 @@ header ul li a:hover {
   transition: ease-in-out 200ms;
 }
 
-.btn-primary:hover {
-  background-color: var(--primary);
-  opacity: 80%;
-}
-
 .btn-secondary {
   background-color: var(--secondary);
   border: none;
   transition: ease-in-out 200ms;
 }
 
+.btn-primary:hover {
+  background-color: var(--primary);
+}
+
 .btn-secondary:hover {
   background-color: var(--secondary);
-  opacity: 80%;
 }
 
 .card {
@@ -108,10 +101,6 @@ header ul li a:hover {
   margin-right: 1em;
   margin-top: 1em;
   width: auto;
-}
-
-.card:hover {
-  scale: 1.01;
 }
 
 .card-title {
@@ -127,10 +116,6 @@ header ul li a:hover {
   margin: 10px;
 }
 
-#contact .btn:hover {
-  border-radius: 45%;
-}
-
 #contact .fa-brands,
 #contact .fa-solid {
   font-size: 30px;
@@ -140,5 +125,48 @@ header ul li a:hover {
 @media screen and (max-width: 750px) {
   header .logo {
     display: none;
+  }
+
+  .dev-photo {
+    width: 20%;
+    height: auto;
+    border-radius: 50%;
+    margin-left: 40%;
+    margin-right: 40%;
+    align-items: center;
+    margin-bottom: 0;
+  }
+
+  .small-logo {
+    text-align: center;
+    margin-bottom: 10%;
+  }
+}
+
+@media screen and (min-width: 751px) {
+  .small-logo {
+    display: none;
+    opacity: 0%;
+  }
+
+  header ul li a:hover {
+    text-decoration: none;
+    opacity: 60%;
+  }
+
+  .btn-primary:hover {
+    opacity: 80%;
+  }
+
+  .btn-secondary:hover {
+    opacity: 80%;
+  }
+
+  .card:hover {
+    scale: 1.01;
+  }
+
+  #contact .btn:hover {
+    border-radius: 45%;
   }
 }
